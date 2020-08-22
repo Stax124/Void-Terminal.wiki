@@ -9,12 +9,12 @@
 
 
 <p align="center">
-  <img src="img/Autocompletion.png">
+  <img src="https://github.com/Stax124/V01D-Terminal/blob/master/img/Autocompletion.png">
 </p>
 
 Easy to use **Windows** terminal made by **Stax124**
 
-V01D-Terminal is **Python** based terminal application build on prompt-toolkit library.
+V01D-Terminal is **Python** based terminal application build on the prompt-toolkit library.
 
 Can be runned as individual or you can pass arguments
 
